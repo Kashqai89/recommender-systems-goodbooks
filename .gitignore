@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# =========================
+# Virtual environments
+# =========================
+
+venv/
+.venv/
+env/
+.env/
+recsys/
+.ipynb_checkpoints/
+
+# =========================
+# Jupyter Notebook
+# =========================
+
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# =========================
+# macOS
+# =========================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+.history/
+
+# =========================
+# Data files
+# =========================
+
+data/raw/
+data/*.csv
+data/*.zip
+data/*.xml
+
+# Но оставляем структуру папки data, если понадобится
+!data/.gitkeep
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+# =========================
+# Temporary files
+# =========================
+
+tmp/
+temp/
+*.tmp

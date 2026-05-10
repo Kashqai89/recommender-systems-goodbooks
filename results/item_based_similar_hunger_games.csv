@@ -1,0 +1,11 @@
+book_id,title,authors,average_rating,ratings_count,similarity_score
+17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,4.3,1831039,0.5946743137705168
+31,The Help,Kathryn Stockett,4.45,1531753,0.5622185341563335
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",4.44,4602479,0.5555261426747853
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,4.03,1719760,0.5476968396164311
+3,"Twilight (Twilight, #1)",Stephenie Meyer,3.57,3866839,0.5091522569922597
+93,The Secret Garden,Frances Hodgson Burnett,4.12,639357,0.4880086554435602
+5,The Great Gatsby,F. Scott Fitzgerald,3.89,2683664,0.4802327427222959
+16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",4.11,1808403,0.47708824606307815
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,3.85,2001311,0.47280843541571194
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,4.19,1531800,0.4721920877944349
